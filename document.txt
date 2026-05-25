@@ -1,1 +1,1 @@
-Line 1: This is the base document.
+Line 1: This is a hotfix from another developer.
