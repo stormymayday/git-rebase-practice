@@ -1,1 +1,2 @@
 Line 1: This is a hotfix from another developer.
+Line 1: This is my cool new feature change.
