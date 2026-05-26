@@ -1,6 +1,3 @@
 Line 1: This is a hotfix from another developer.
-<<<<<<< HEAD
 Line 1: This is my cool new feature change.
-=======
 Line 2: Critical security hotfix.
->>>>>>> 72b1e30 (Add critical hotfix to line 2)
